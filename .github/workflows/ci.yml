@@ -93,7 +93,7 @@ jobs:
 
     - name: Add mypy PR comment
       if: always() && github.event_name == 'pull_request'
-      uses: marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88 # v3.0.5
+      uses: marocchino/sticky-pull-request-comment@c3e6139e1aa911ef0265c0fbefdcf036f68acdfe # v4.0.2
       with:
         header: mypy
         recreate: true
@@ -125,7 +125,7 @@ jobs:
         cache: 'pip'
 
     - name: Install Node.js
-      uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
       with:
         node-version: '10.x'
 
@@ -338,7 +338,7 @@ jobs:
 
     - name: Add diff coverage PR comment
       if: always() && github.event_name == 'pull_request' && steps.diff-coverage.outcome != 'skipped'
-      uses: marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88 # v3.0.5
+      uses: marocchino/sticky-pull-request-comment@c3e6139e1aa911ef0265c0fbefdcf036f68acdfe # v4.0.2
       with:
         header: diff-coverage
         recreate: true
@@ -402,7 +402,7 @@ jobs:
 
     - name: Add coverage PR comment
       if: always() && github.event_name == 'pull_request'
-      uses: marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88 # v3.0.5
+      uses: marocchino/sticky-pull-request-comment@c3e6139e1aa911ef0265c0fbefdcf036f68acdfe # v4.0.2
       with:
         header: coverage
         recreate: true
